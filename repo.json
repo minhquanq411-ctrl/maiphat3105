@@ -18,8 +18,8 @@
       "size": 2555968,
       "supportedOS": [
         {
-          "minimum": "18.0",
-          "maximum": "18.7.1"
+          "minimum": "1.0",
+          "maximum": "99.0"
         }
       ],
       "featured": true,
