@@ -3,7 +3,6 @@
   "identifier": "com.maiphat.repository",
   "name": "MaiPhat Repository",
   "description": "Kho Patch 3105 cua MaiPhat",
-  "accentColor": "#008080",
   "packages": [
     {
       "identifier": "mod-alock-01",
@@ -14,12 +13,12 @@
       "description": "Patch 3105",
       "category": "Customization",
       "download": "packages/mod-alock-3105.3105",
-      "sha256": "GIU_NGUYEN_SHA256_CU",
+      "sha256": "GIU_NGUYEN_SHA256_DUNG_CUA_FILE",
       "size": 2555968,
       "supportedOS": [
         {
-          "minimum": "15.0",
-          "maximum": "36.7"
+          "minimum": "1.0",
+          "maximum": "99.0"
         }
       ],
       "featured": true,
