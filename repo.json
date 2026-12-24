@@ -1,1 +1,15 @@
-
+{
+  "packages": [
+    {
+      "name": "MOD ALOCK 1",
+      "version": "1.0",
+      "description": "MOD ALOCK 1 - 3105 Patch",
+      "fileName": "MOD ALOCK 1.3105",
+      "downloadURL": "https://raw.githubusercontent.com/minhquang411-ctrl/maiphat3105/main/MOD%20ALOCK%201.3105",
+      "sha256": "c15c36584e49879fdc8cdb69dcb45d34c09561b5bbb81e2a8f451c416f06113f",
+      "size": 2555968,
+      "featured": true,
+      "isPrivate": false
+    }
+  ]
+}
