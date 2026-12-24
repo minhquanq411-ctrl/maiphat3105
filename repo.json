@@ -3,5 +3,17 @@
   "identifier": "com.maiphat.repository",
   "name": "MaiPhat Repository",
   "description": "Kho Patch 3105 cua MaiPhat",
-  "packages": []
+  "packages": [
+    {
+      "identifier": "mod-alock-01",
+      "kind": "patch",
+      "name": "MOD ALOCK 1.3105",
+      "author": "MaiPhat",
+      "version": "1.0.0",
+      "summary": "MOD ALOCK 1.3105",
+      "description": "Patch 3105",
+      "category": "Customization",
+      "download": "https://raw.githubusercontent.com/minhquang411-ctrl/maiphat3105/refs/heads/main/packages/MOD%20ALOCK%201.3105"
+    }
+  ]
 }
