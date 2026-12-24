@@ -6,14 +6,15 @@
   "packages": [
     {
       "identifier": "mod-alock-01",
+      "kind": "patch",
       "name": "MOD ALOCK 1.3105",
       "author": "MaiPhat",
       "version": "1.0.0",
       "summary": "MOD ALOCK 1.3105",
-      "description": "Patch 3105",
+      "description": "Patch 3105 ho tro iOS",
       "category": "Customization",
-      "download": "packages/mod-alock-3105.3105",
-      "sha256": "GIU_NGUYEN_SHA256_DUNG_CUA_FILE",
+      "download": "https://raw.githubusercontent.com/minhquang411-ctrl/maiphat3105/refs/heads/main/packages/mod-alock-3105.3105",
+      "sha256": "THAY_SHA256_THAT_CUA_FILE",
       "size": 2555968,
       "supportedOS": [
         {
